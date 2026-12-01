@@ -1,0 +1,2 @@
+mode,size,tolerance,processes,iterations,max_change,checksum,total_seconds,compute_seconds,verify_mean_seconds,verify_min_seconds,exchange_mean_seconds,serial_seconds
+parallel,2048,0.0001,4,2421,9.9977679257734486e-05,77877.931973650222,76.940454242,34.699344534,24.534103132,14.114073130,17.664825294,0

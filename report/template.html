@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>T4 Gauss-Seidel MPI</title>
+<style>
+  @page { size: A4; margin: 14mm 13mm 14mm 13mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 10pt;
+         line-height: 1.22; color: #0b0b0b; background: #fff; margin: 0; }
+  header { text-align: center; margin-bottom: 6pt; }
+  header h1 { font-size: 13.5pt; margin: 0 0 2pt; }
+  header p { margin: 0; font-size: 9pt; }
+  header a { color: #0b0b0b; }
+  .cols { column-count: 2; column-gap: 7mm; text-align: justify;
+          hyphens: auto; }
+  .cols h2 { font-size: 10.5pt; margin: 5pt 0 2pt; break-after: avoid; }
+  .cols p { margin: 0 0 3.5pt; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.7pt; }
+  .page { break-before: page; }
+  .page h2 { font-size: 11pt; margin: 0 0 4pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 7.6pt;
+          margin-bottom: 4pt; font-family: Arial, sans-serif; }
+  caption { text-align: left; font-weight: bold; font-size: 8pt;
+            margin-bottom: 1pt; }
+  th, td { padding: 0.8pt 3pt; text-align: right; }
+  th { border-bottom: 0.8pt solid #0b0b0b; font-weight: bold; }
+  thead tr { border-top: 0.8pt solid #0b0b0b; }
+  tbody tr:last-child td { border-bottom: 0.8pt solid #0b0b0b; }
+  td:first-child, th:first-child { text-align: left; }
+  td.muted { color: #52514e; text-align: center; }
+  figure { margin: 2pt 0 3pt; }
+  figure img { width: 100%; }
+  figcaption { font-size: 8pt; color: #333; }
+  .file { break-inside: auto; margin-bottom: 6pt; }
+  .file h3 { font: bold 8.5pt Arial, sans-serif; margin: 4pt 0 1pt;
+             border-bottom: 0.6pt solid #999; }
+  table.code { font: 7.2pt/1.18 Consolas, "Courier New", monospace;
+               width: auto; margin: 0; }
+  table.code td { padding: 0 0 0 4pt; text-align: left; white-space: pre;
+                  vertical-align: top; border: 0; }
+  table.code td.ln { color: #8a8984; text-align: right; padding: 0 4pt 0 0;
+                     border-right: 0.6pt solid #ccc; user-select: none; }
+  table.code tr:last-child td { border-bottom: 0; }
+</style>
+</head>
+<body>
+{{TEXTO}}
+<section class="page">
+  <h2>Tabelas e gráficos</h2>
+  {{TABELAS}}
+  <figure><img src="fig_speedup.png" alt="Speed-up medido, ideal e teto de Amdahl">
+    <figcaption>Figura 1: speed-up (escala log<sub>2</sub>). Base: executável sequencial, mediana de 3 execuções. Faixa cinza: 64 processos em 4 nós com HT.</figcaption></figure>
+  <figure><img src="fig_phases.png" alt="Tempo por fase em barras empilhadas">
+    <figcaption>Figura 2: tempo médio por processo em cada fase. A verificação é dividida em custo (menor tempo entre os processos) e espera (média − mínimo).</figcaption></figure>
+</section>
+<section class="page">
+  <h2>Código</h2>
+  {{CODIGO}}
+</section>
+</body>
+</html>

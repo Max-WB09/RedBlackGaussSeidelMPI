@@ -1,0 +1,2 @@
+mode,size,tolerance,processes,iterations,max_change,checksum,total_seconds,compute_seconds,verify_mean_seconds,verify_min_seconds,exchange_mean_seconds,serial_seconds
+sequential,2048,0.0001,1,2421,9.9977679257734486e-05,77877.931973650222,101.685869351,101.651712617,0,0,0,0.034156734
